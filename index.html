@@ -14,15 +14,16 @@
     <link href="css/bootstrap.min.css" rel="stylesheet"/>
     <link href="css/bootstrap-icons.css" rel="stylesheet"/>
     <link href="css/templatemo-kind-heart-charity.css" rel="stylesheet"/>
+    <link href="https://fonts.googleapis.com/css2?family=Source+Serif+4:opsz,wght@8..60,400;8..60,500;8..60,600;8..60,700&display=swap" rel="stylesheet"/>
     <style>
       .home-news-section {
         background: #f8fbff;
       }
       .home-news-box {
         background: #ffffff;
-        border-radius: 20px;
-        padding: 28px 30px;
-        box-shadow: 0 12px 32px rgba(15,37,84,.08);
+        border-radius: 16px;
+        padding: 20px 22px;
+        box-shadow: 0 8px 24px rgba(15,37,84,.07);
         border: 1px solid rgba(15,37,84,.06);
       }
       .home-news-head {
@@ -31,7 +32,7 @@
         align-items: flex-end;
         gap: 16px;
         flex-wrap: wrap;
-        margin-bottom: 18px;
+        margin-bottom: 12px;
       }
       .home-news-head h5 {
         margin-bottom: 6px;
@@ -42,17 +43,18 @@
       }
       .home-news-filters {
         display: flex;
-        gap: 10px;
+        gap: 7px;
         flex-wrap: wrap;
-        margin-bottom: 20px;
+        margin-bottom: 12px;
       }
       .home-news-chip {
         border: 1px solid #dbe4f0;
         background: #fff;
         color: #24324b;
+        font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
         border-radius: 999px;
-        padding: 10px 16px;
-        font-size: 14px;
+        padding: 7px 12px;
+        font-size: 12px;
         font-weight: 700;
         cursor: pointer;
         transition: all .18s ease;
@@ -66,14 +68,14 @@
       .home-news-timeline {
         position: relative;
         display: grid;
-        gap: 18px;
+        gap: 8px;
       }
       .home-news-item {
         display: grid;
-        grid-template-columns: 120px 120px 1fr;
-        gap: 18px;
+        grid-template-columns: 112px 112px minmax(0, 1fr);
+        gap: 16px;
         align-items: start;
-        padding-top: 18px;
+        padding: 8px 0;
         border-top: 1px solid #e7edf6;
       }
       .home-news-item:first-child {
@@ -86,21 +88,25 @@
       .home-news-date {
         color: #2f6cff;
         font-weight: 700;
-        font-size: 14px;
-        line-height: 1.4;
+        font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+        font-size: 12px;
+        line-height: 1.35;
+        letter-spacing: .01em;
+        white-space: nowrap;
       }
       .home-news-badge {
         display: inline-flex;
         align-items: center;
         justify-content: center;
-        padding: 7px 12px;
+        font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+        padding: 5px 9px;
         border-radius: 999px;
         font-size: 11px;
         font-weight: 800;
-        letter-spacing: .04em;
+        letter-spacing: .06em;
         text-transform: uppercase;
         color: #fff;
-        min-width: 96px;
+        min-width: 82px;
       }
       .badge-publication { background: #5b6cff; }
       .badge-event { background: #1c9ab6; }
@@ -108,21 +114,67 @@
       .badge-people { background: #ef8d2f; }
       .badge-achievement { background: #e4572e; }
       .home-news-content h6 {
-        margin-bottom: 8px;
-        font-size: 18px;
+        margin-bottom: 3px;
+        font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+        font-size: 14px;
         line-height: 1.35;
+        font-weight: 600;
+        letter-spacing: .005em;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 1;
+        overflow: hidden;
       }
       .home-news-content p {
-        margin-bottom: 8px;
+        margin-bottom: 2px;
         color: #5f6f87;
+        font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+        font-size: 12px;
+        line-height: 1.35;
+        font-weight: 400;
+        letter-spacing: .008em;
+        display: -webkit-box;
+        -webkit-box-orient: vertical;
+        -webkit-line-clamp: 1;
+        overflow: hidden;
+      }
+      .home-news-content p.expanded-summary {
+        display: block;
+        -webkit-line-clamp: unset;
+        overflow: visible;
+      }
+      .home-news-content {
+        position: relative;
+        min-width: 0;
+      }
+      .home-news-summary-toggle {
+        display: inline-flex;
+        align-items: center;
+        border: none;
+        background: transparent;
+        color: #2f6cff;
+        font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+        font-size: 11px;
+        line-height: 16px;
+        font-weight: 800;
+        cursor: pointer;
+        white-space: nowrap;
+        padding: 0;
+      }
+      .home-news-summary-toggle:focus-visible {
+        outline: 2px solid #2f6cff;
+        outline-offset: 2px;
       }
       .home-news-links {
         display: flex;
-        gap: 14px;
-        flex-wrap: wrap;
+        gap: 10px;
+        flex-wrap: nowrap;
+        margin-top: 1px;
       }
       .home-news-links a {
-        font-size: 14px;
+        font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+        font-size: 11px;
+        line-height: 1.1;
         font-weight: 700;
         text-decoration: none;
         display: inline-flex;
@@ -131,13 +183,13 @@
       }
       @media (max-width: 991px) {
         .home-news-item {
-          grid-template-columns: 1fr;
-          gap: 10px;
+          grid-template-columns: 96px 112px minmax(0, 1fr);
+          gap: 12px;
         }
       }
 
       .home-news-actions{
-        margin-top: 26px;
+        margin-top: 16px;
         display:flex;
         justify-content:center;
       }
@@ -232,24 +284,24 @@
       }
       .home-news-item.milestone-founded{
         position:relative;
-        padding:22px 22px 18px 18px;
+        padding:10px 12px 9px;
         border-top:none;
-        border-radius:22px;
+        border-radius:12px;
         background:
         radial-gradient(circle at top right, rgba(47,108,255,.10), transparent 26%),
         linear-gradient(180deg, rgba(255,255,255,1), rgba(246,249,255,1));
         border:1px solid rgba(47,108,255,.16);
-        box-shadow:0 16px 34px rgba(15,37,84,.08);
+        box-shadow:0 6px 16px rgba(15,37,84,.07);
       }
       .home-news-item.milestone-founded::before{
         content:"Milestone";
         position:absolute;
-        top:16px;
-        right:18px;
+        top:8px;
+        right:10px;
         display:inline-flex;
         align-items:center;
         justify-content:center;
-        padding:7px 12px;
+        padding:4px 8px;
         border-radius:999px;
         background:linear-gradient(135deg, #1f5fff, #0b2f73);
         color:#fff;
@@ -263,7 +315,8 @@
       }
       .home-news-item.milestone-founded .home-news-content h6{
         color:#0b2f73;
-        font-size:20px;
+        font-family:'Source Serif 4', Georgia, 'Times New Roman', serif;
+        font-size:13px;
       }
       .home-news-item.milestone-founded .home-news-content p{
         color:#46556d;
@@ -278,9 +331,40 @@
         }
       }
 
+      @media (max-width: 575px){
+        .home-news-box{
+          padding:16px 14px;
+        }
+        .home-news-item{
+          grid-template-columns:92px 1fr;
+          gap:10px;
+        }
+        .home-news-content{
+          grid-column:1 / -1;
+        }
+        .home-news-item.recruiting-highlight,
+        .home-news-item.milestone-founded,
+        .home-news-item.top-tier-publication{
+          padding:8px 0;
+          margin-left:0;
+          margin-right:0;
+        }
+        .home-news-item.recruiting-highlight::before,
+        .home-news-item.milestone-founded::before{
+          display:none;
+        }
+        .home-news-filters{
+          gap:5px;
+        }
+        .home-news-chip{
+          padding:6px 9px;
+          font-size:11px;
+        }
+      }
+
 
       .home-news-badge.top-tier{
-        background: linear-gradient(135deg, #ffb100, #ff7a00);
+        background: #5b6cff;
         color:#fff;
       }
       .home-news-venue{
@@ -295,23 +379,23 @@
         font-size:10px;
         font-weight:800;
         letter-spacing:.05em;
-        background:linear-gradient(135deg,#ffb100,#ff7a00);
-        color:#fff;
+        background:#eef1ff;
+        color:#4f5fd8;
       }
 
 
       .home-news-item.top-tier-publication{
-        border-radius:18px;
-        padding:16px 16px 14px;
-        margin-left:-8px;
-        margin-right:-8px;
-        background:linear-gradient(180deg, rgba(255,183,0,.06), rgba(255,255,255,1));
-        box-shadow:0 10px 24px rgba(255,145,0,.08);
-        transition:transform .18s ease, box-shadow .18s ease;
+        border-radius:0;
+        padding:8px 0;
+        margin-left:0;
+        margin-right:0;
+        background:none;
+        box-shadow:none;
+        transition:none;
       }
       .home-news-item.top-tier-publication:hover{
-        transform:translateY(-2px) scale(1.01);
-        box-shadow:0 16px 32px rgba(255,145,0,.12);
+        transform:none;
+        box-shadow:none;
       }
 
 
@@ -857,32 +941,16 @@
 
       .home-news-item.recruiting-highlight {
         position: relative;
-        padding: 22px 22px 18px 18px;
-        border-top: none;
-        border-radius: 22px;
-        background:
-        radial-gradient(circle at top right, rgba(47,108,255,.12), transparent 26%),
-        linear-gradient(180deg, #ffffff, #f6f9ff);
-        border: 1px solid rgba(47,108,255,.22);
-        box-shadow: 0 16px 34px rgba(15,37,84,.08);
+        padding: 8px 0;
+        border-top: 1px solid #e7edf6;
+        border-radius: 0;
+        background: none;
+        box-shadow: none;
       }
 
       .home-news-item.recruiting-highlight::before {
-        content: "Recruiting";
-        position: absolute;
-        top: 16px;
-        right: 18px;
-        display: inline-flex;
-        align-items: center;
-        justify-content: center;
-        padding: 7px 12px;
-        border-radius: 999px;
-        background: linear-gradient(135deg, #1f5fff, #0b2f73);
-        color: #ffffff;
-        font-size: 11px;
-        font-weight: 800;
-        letter-spacing: .08em;
-        text-transform: uppercase;
+        content: none;
+        display: none;
       }
 
       .home-news-item.recruiting-highlight .home-news-date {
@@ -890,9 +958,10 @@
       }
 
       .home-news-item.recruiting-highlight .home-news-content h6 {
-        color: #0b2f73;
-        font-size: 20px;
-        font-weight: 800;
+        color: inherit;
+        font-family: 'Source Serif 4', Georgia, 'Times New Roman', serif;
+        font-size: 13px;
+        font-weight: 600;
       }
 
       .home-news-item.recruiting-highlight .home-news-content p {
@@ -1230,6 +1299,48 @@
                       </div>
                     </div>
                   </div>
+                  <div class="home-news-item" data-category="service">
+                    <div class="home-news-date">Dec 2026</div>
+                    <div>
+                      <span class="home-news-badge badge-service">Service</span>
+                    </div>
+                    <div class="home-news-content">
+                      <h6>Kwanghyun Park has been appointed as Local Arrangements Chair for ACM SIGMOD 2028.</h6>
+                      <p>Prof. Kwanghyun Park was appointed as a Local Arrangements Chair for ACM SIGMOD 2028, a top-tier database conference being held in Korea for the first time.</p>
+                      <div class="home-news-links">
+                        <a href="https://2028.sigmod.org/org/conference/" target="_blank" rel="noopener">View organizers<i class="bi bi-arrow-right"></i></a>
+                        <a href="faculty.html">View faculty profile<i class="bi bi-arrow-right"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="home-news-item top-tier-publication" data-category="publication">
+                    <div class="home-news-date">Dec 2026</div>
+                    <div>
+                      <span class="home-news-badge badge-publication">Publication</span>
+                    </div>
+                    <div class="home-news-content">
+                      <h6>One paper (titled "SAGER") was accepted to <span class="venue-with-badge">IEEE INFOCOM</span> [Top-tier].</h6>
+                      <p>The paper, "SAGER: Fine-Grained and Dynamic GPU Scheduling for SLM-Agent Serving," was accepted for inclusion in the IEEE INFOCOM 2027 conference technical program. The work addresses fine-grained, dynamic GPU scheduling for efficient SLM-agent serving.</p>
+                      <div class="home-news-links">
+                        <a href="https://infocom2027.ieee-infocom.org/" target="_blank" rel="noopener">INFOCOM 2027<i class="bi bi-arrow-right"></i></a>
+                      </div>
+                    </div>
+                  </div>
+                  <div class="home-news-item top-tier-publication" data-category="publication">
+                    <div class="home-news-date">July 2026</div>
+                    <div>
+                      <span class="home-news-badge badge-publication">Publication</span>
+                    </div>
+                    <div class="home-news-content">
+                      <h6>One paper (titled "CANNON") was accepted to <span class="venue-with-badge">DAC</span> [Top-tier].</h6>
+                      <p>Ganghyun Kim presented CANNON at DAC 2026, introducing a fully offloaded CXL near-memory processing architecture for approximate nearest neighbor search on real hardware. The work achieves up to two orders of magnitude performance improvement over state-of-the-art CPU and GPU baselines.</p>
+                      <div class="home-news-links">
+                        <a href="conferences.html">View paper<i class="bi bi-arrow-right"></i></a>
+                        <a href="https://doi.org/10.1145/3770743.3803905" target="_blank" rel="noopener">View ACM DOI<i class="bi bi-arrow-right"></i></a>
+                        <a href="https://research.skhynix.com/blog/insights/detail/summary-cannon-a-cxl-based-near-memory-processing-architecture-for-approximate-nearest-neighbor-search-on-real-hardware" target="_blank" rel="noopener">SK hynix highlight<i class="bi bi-arrow-right"></i></a>
+                      </div>
+                    </div>
+                  </div>
                   <div class="home-news-item top-tier-publication" data-category="publication">
                     <div class="home-news-date">June 2026</div>
                     <div>
@@ -1410,39 +1521,6 @@
                       <div class="home-news-links">
                         <a href="team.html">
                           Meet the team
-                          <i class="bi bi-arrow-right">
-                          </i>
-                        </a>
-                      </div>
-                    </div>
-                  </div>
-                  <div class="home-news-item top-tier-publication" data-category="publication">
-                    <div class="home-news-date">
-                      Feb 2026
-                    </div>
-                    <div>
-                      <span class="home-news-badge badge-publication">
-                        Publication
-                      </span>
-                    </div>
-                    <div class="home-news-content">
-                      <h6>
-                        One paper (titled "CANNON") was accepted to
-                        <span class="venue-with-badge">
-                          DAC
-                        </span>
-                        [Top-tier].
-                      </h6>
-                      <p>
-                        This work was accepted to
-                        <strong>
-                          DAC 2026
-                        </strong>
-                        , reflecting ongoing research progress from BDAI Lab.
-                      </p>
-                      <div class="home-news-links">
-                        <a href="conferences.html">
-                          View paper
                           <i class="bi bi-arrow-right">
                           </i>
                         </a>
@@ -3079,7 +3157,7 @@
         const pagination = document.getElementById('homeNewsPagination');
         let activeFilter = 'all';
         let currentPage = 1;
-        const pageSize = 10;
+        const pageSize = 15;
 
         function getFilteredItems() {
           return items.filter(item => {
@@ -3175,7 +3253,45 @@
             item.classList.remove('hidden-news-item');
           });
 
+          requestAnimationFrame(setupSummaryToggles);
           renderPagination(filtered.length);
+        }
+
+        function setupSummaryToggles(){
+          document.querySelectorAll('.home-news-item:not(.hidden-news-item) .home-news-content').forEach(content => {
+            const summary = content.querySelector('p');
+            if (!summary) return;
+
+            const isOverflowing = summary.scrollHeight > summary.clientHeight + 1;
+            if (isOverflowing) {
+              summary.classList.add('needs-expand');
+              let links = content.querySelector('.home-news-links');
+              if (!links) {
+                links = document.createElement('div');
+                links.className = 'home-news-links';
+                content.appendChild(links);
+              }
+              let toggle = links.querySelector('.home-news-summary-toggle');
+              if (!toggle) {
+                toggle = document.createElement('button');
+                toggle.type = 'button';
+                toggle.className = 'home-news-summary-toggle';
+                links.appendChild(toggle);
+              }
+              toggle.textContent = 'Read full';
+              toggle.setAttribute('aria-expanded', 'false');
+
+              toggle.onclick = function(){
+                const expanded = summary.classList.toggle('expanded-summary');
+                summary.setAttribute('aria-expanded', String(expanded));
+                toggle.textContent = expanded ? 'Read less' : 'Read full';
+                toggle.setAttribute('aria-expanded', String(expanded));
+              };
+            } else {
+              const toggle = content.querySelector('.home-news-summary-toggle');
+              if (toggle) toggle.remove();
+            }
+          });
         }
 
         chips.forEach(chip => {
