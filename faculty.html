@@ -169,6 +169,49 @@
                 display:grid;
                 gap:16px;
             }
+            .national-service-list{
+                display:grid;
+                gap:0;
+            }
+            .national-service-item{
+                display:grid;
+                grid-template-columns:96px 1fr;
+                gap:16px;
+                align-items:center;
+                min-height:62px;
+                padding:12px 0;
+                border-top:1px solid rgba(15,37,84,.07);
+            }
+            .national-service-item:first-child{
+                border-top:0;
+                padding-top:4px;
+            }
+            .national-service-content{
+                min-width:0;
+                color:#24324b;
+                line-height:1.55;
+            }
+            .national-service-name{
+                display:block;
+                color:#0b2f73;
+                font-size:15px;
+                font-weight:800;
+                line-height:1.55;
+            }
+            .organizer-workshop-name{
+                display:inline-block;
+                color:#0b2f73;
+                font-size:15px;
+                font-weight:800;
+                line-height:1.55;
+            }
+            .national-service-role{
+                display:block;
+                margin-top:3px;
+                color:#70809a;
+                font-size:14px;
+                font-weight:700;
+            }
             .talk-item{
                 display:grid;
                 grid-template-columns: 70px 1fr;
@@ -229,6 +272,7 @@
             @media (max-width:991px){
                 .faculty-profile-card{position:relative;top:auto;margin-bottom:26px;}
                 .academic-panel{padding:24px 20px;}
+                .national-service-item{grid-template-columns:82px 1fr;}
                 .talk-item{grid-template-columns:1fr;}
             }
         
@@ -889,6 +933,31 @@
 
                                 <div class="academic-section">
                                     <div class="academic-title">
+                                        <span class="academic-title-icon"><i class="bi bi-bank"></i></span>
+                                        <h6>National Committees and Advisory Groups</h6>
+                                    </div>
+
+                                    <div class="academic-subsection">
+                                        <div class="academic-subtitle">Government and Public Advisory Service</div>
+                                        <div class="national-service-list">
+                                            <div class="national-service-item">
+                                                <div class="talk-year">2025-26</div>
+                                                <div class="national-service-content">
+                                                    <span class="national-service-name">Artificial Intelligence Technical Coordination Committee for National Strategic Technologies</span>
+                                                </div>
+                                            </div>
+                                            <div class="national-service-item">
+                                                <div class="talk-year">2025-26</div>
+                                                <div class="national-service-content">
+                                                    <span class="national-service-name">Artificial Intelligence Advisory Group, National Assembly Library of the Republic of Korea</span>
+                                                </div>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+
+                                <div class="academic-section">
+                                    <div class="academic-title">
                                         <span class="academic-title-icon"><i class="bi bi-globe2"></i></span>
                                         <h6>International Activities</h6>
                                     </div>
@@ -899,7 +968,7 @@
                                             <ul class="academic-list">
                                                 <li><i class="bi-check-circle-fill"></i><p><a href="https://2028.sigmod.org/org/conference/">Local Chair, ACM SIGMOD'28</a></p></li>
                                                 <li><i class="bi-check-circle-fill"></i><p><a href="https://bigcomp2027-website.pages.dev/organization/">Program Co-chair, IEEE BigComp'27</a></p></li>
-                                                <li><i class="bi-check-circle-fill"></i><p><a href="https://ws-d2et.w.waseda.jp/">International Workshop on New Generation Databases and Data-Empowering Technologies in Big Data Era</a><br>In conjunction with <a href="https://conferences.cis.um.edu.mo/ieeebigdata2025/">IEEE BigData'25</a></p></li>
+                                                <li><i class="bi-check-circle-fill"></i><p><a class="organizer-workshop-name" href="https://ws-d2et.w.waseda.jp/">International Workshop on New Generation Databases and Data-Empowering Technologies in Big Data Era</a><br>In conjunction with <a href="https://conferences.cis.um.edu.mo/ieeebigdata2025/">IEEE BigData'25</a></p></li>
                                                 <li><i class="bi-check-circle-fill"></i><p><a href="https://qdml2025.github.io/">International Workshop on Quantum Data and Machine Learning (QDML'25)</a><br>In conjunction with <a href="https://ieee-icde.org/2025/">IEEE ICDE'25</a></p></li>
                                                 <li><i class="bi-check-circle-fill"></i><p><a href="https://www.wis.ewi.tudelft.nl/dbml2023">International Workshop on Databases and Machine Learning (DBML'23)</a><br>In conjunction with <a href="https://icde2023.ics.uci.edu/">IEEE ICDE'23</a></p></li>
                                             </ul>
@@ -908,8 +977,7 @@
                                         <div class="academic-subsection">
                                             <div class="academic-subtitle">Senior Program Committee / Area Chair / Meta Reviewer</div>
                                             <ul class="academic-list">
-                                                <li><i class="bi-check-circle-fill"></i><p><a href="https://icde2027.github.io/">IEEE ICDE'27</a></p></li>
-                                                <li><i class="bi-check-circle-fill"></i><p><a href="https://dasfaa2027.github.io/">DASFAA'27</a></p></li>
+                                                <li><i class="bi-check-circle-fill"></i><p><a href="https://icde2027.github.io/">IEEE ICDE'27</a>, <a href="https://dasfaa2027.github.io/">DASFAA'27</a></p></li>
                                             </ul>
                                         </div>
 
