@@ -198,6 +198,15 @@
                 font-weight:800;
                 line-height:1.55;
             }
+            .national-service-name a{
+                color:inherit;
+                font-weight:inherit;
+                text-decoration:none;
+                border-bottom:1px solid rgba(47,108,255,.22);
+            }
+            .national-service-name a:hover{
+                color:#2f6cff;
+            }
             .organizer-workshop-name{
                 display:inline-block;
                 color:#0b2f73;
@@ -212,18 +221,6 @@
                 font-size:14px;
                 font-weight:700;
             }
-            .talk-item{
-                display:grid;
-                grid-template-columns: 70px 1fr;
-                gap:18px;
-                align-items:flex-start;
-                padding:14px 0;
-                border-top:1px solid rgba(15,37,84,.07);
-            }
-            .talk-item:first-child{
-                border-top:0;
-                padding-top:0;
-            }
             .talk-year{
                 display:inline-flex;
                 align-items:center;
@@ -236,15 +233,8 @@
                 font-size:12px;
                 font-weight:850;
             }
-            .talk-title{
-                color:#24324b;
-                font-weight:850;
-                margin-bottom:4px;
-            }
-            .talk-meta{
-                color:#70809a;
+            .talk-detail-title{
                 font-size:14px;
-                line-height:1.55;
             }
             .logo-strip{
                 display:flex;
@@ -273,35 +263,8 @@
                 .faculty-profile-card{position:relative;top:auto;margin-bottom:26px;}
                 .academic-panel{padding:24px 20px;}
                 .national-service-item{grid-template-columns:82px 1fr;}
-                .talk-item{grid-template-columns:1fr;}
             }
         
-            .talk-category{
-                display:flex;
-                align-items:center;
-                gap:10px;
-                margin-bottom:14px;
-                color:#0b2f73;
-                font-weight:850;
-                font-size:15px;
-            }
-            .talk-category::before{
-                content:"";
-                width:9px;
-                height:9px;
-                border-radius:50%;
-                background:#2f6cff;
-                box-shadow:0 0 0 5px rgba(47,108,255,.10);
-            }
-            .talk-category-international::before{
-                background:#0b8f91;
-                box-shadow:0 0 0 5px rgba(11,143,145,.10);
-            }
-            .talk-category-domestic::before{
-                background:#2f6cff;
-                box-shadow:0 0 0 5px rgba(47,108,255,.10);
-            }
-
         
 
 /* ===== Join Us: Professional Landing-Page Style ===== */
@@ -997,41 +960,39 @@
                                 <div class="academic-section">
                                     <div class="academic-title">
                                         <span class="academic-title-icon"><i class="bi bi-mic"></i></span>
-                                        <h6>Invited Talks</h6>
+                                        <h6>Invited Talks &amp; Panels</h6>
                                     </div>
 
-                                    <div class="academic-subsection">
-                                        <div class="talk-category talk-category-international">International Invited Talks</div>
-
-                                        <div class="talk-item">
-                                            <div class="talk-year">2026</div>
-                                            <div>
-                                                <div class="talk-title"><a href="https://damon-db.org/">DaMoN 2026</a>, NDBC 2026</div>
-                                                <div class="talk-meta">International invited talk / workshop presentation</div>
-                                            </div>
-                                        </div>
-
-                                        <div class="talk-item">
-                                            <div class="talk-year">2025</div>
-                                            <div>
-                                                <div class="talk-title"><a href="https://conf.ccf.org.cn/web/html7/JBdetail.html?channelId=8a9e362c983bcec5019841c96b660049&CmsId=f9d17335b52048a58add5e54ec6da386&globalId=m1318869215809245184173448452445">NDBC 2025</a></div>
-                                                <div class="talk-meta">International invited talk</div>
-                                            </div>
-                                        </div>
-
-                                        <div class="talk-item">
-                                            <div class="talk-year">2024</div>
-                                            <div>
-                                                <div class="talk-title"><a href="https://sites.google.com/view/kjdb2024/program">KJDB 2024</a></div>
-                                                <div class="talk-meta">International invited talk</div>
-                                            </div>
-                                        </div>
-
-                                        <div class="talk-item">
-                                            <div class="talk-year">2023</div>
-                                            <div>
-                                                <div class="talk-title"><a href="https://www.nri.cmc.osaka-u.ac.jp/2023/11/23/nea2023/">Northeast Asia Symposium 2023</a></div>
-                                                <div class="talk-meta">International invited talk</div>
+                                    <div class="activity-grid">
+                                        <div class="academic-subsection">
+                                            <div class="academic-subtitle">International Invited Talks &amp; Panels</div>
+                                            <div class="national-service-list">
+                                                <div class="national-service-item">
+                                                    <div class="talk-year">2026</div>
+                                                    <div class="national-service-content">
+                                                        <div class="national-service-name"><a href="https://kjdb2026.github.io/program.html">KJDB 2026</a> <span class="talk-detail-title">Data Harness and Systems for AI Agents</span></div>
+                                                        <div class="national-service-name"><a href="https://damon-db.org/">DaMoN 2026</a>: <span class="talk-detail-title">Query Execution Beyond the CPU</span></div>
+                                                        <div class="national-service-name">NDBC 2026</div>
+                                                    </div>
+                                                </div>
+                                                <div class="national-service-item">
+                                                    <div class="talk-year">2025</div>
+                                                    <div class="national-service-content">
+                                                        <div class="national-service-name"><a href="https://conf.ccf.org.cn/web/html7/JBdetail.html?channelId=8a9e362c983bcec5019841c96b660049&amp;CmsId=f9d17335b52048a58add5e54ec6da386&amp;globalId=m1318869215809245184173448452445">NDBC 2025</a>: <span class="talk-detail-title">Big Data Systems for ML</span></div>
+                                                    </div>
+                                                </div>
+                                                <div class="national-service-item">
+                                                    <div class="talk-year">2024</div>
+                                                    <div class="national-service-content">
+                                                        <div class="national-service-name"><a href="https://sites.google.com/view/kjdb2024/program">KJDB 2024</a>: <span class="talk-detail-title">Database Systems for ML Prediction</span></div>
+                                                    </div>
+                                                </div>
+                                                <div class="national-service-item">
+                                                    <div class="talk-year">2023</div>
+                                                    <div class="national-service-content">
+                                                        <div class="national-service-name"><a href="https://www.nri.cmc.osaka-u.ac.jp/2023/11/23/nea2023/">Northeast Asia Symposium 2023</a></div>
+                                                    </div>
+                                                </div>
                                             </div>
                                         </div>
                                     </div>
