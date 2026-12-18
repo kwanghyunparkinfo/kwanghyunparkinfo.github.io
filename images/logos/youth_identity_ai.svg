@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 768 512" role="img" aria-labelledby="title">
+  <title id="title">AI-mediated youth identity research</title>
+  <rect width="768" height="512" fill="#fff"/>
+  <path d="M120 86h528a44 44 0 0 1 44 44v238a44 44 0 0 1-44 44H316l-112 64v-64h-84a44 44 0 0 1-44-44V130a44 44 0 0 1 44-44Z" fill="#f3f8ff" stroke="#3899f5" stroke-width="14" stroke-linejoin="round"/>
+  <circle cx="248" cy="214" r="52" fill="#dceeff" stroke="#2478d4" stroke-width="12"/>
+  <path d="M150 360c10-58 45-88 98-88s88 30 98 88" fill="#dceeff" stroke="#2478d4" stroke-width="12" stroke-linecap="round"/>
+  <path d="M412 180h170M412 256h132M412 332h92" fill="none" stroke="#3899f5" stroke-width="18" stroke-linecap="round"/>
+  <circle cx="590" cy="180" r="16" fill="#2478d4"/>
+  <circle cx="562" cy="256" r="16" fill="#2478d4"/>
+  <circle cx="510" cy="332" r="16" fill="#2478d4"/>
+  <path d="m370 134 10 24 24 10-24 10-10 24-10-24-24-10 24-10 10-24Z" fill="#75c5ff"/>
+</svg>

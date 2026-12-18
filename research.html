@@ -966,6 +966,54 @@
 	text-transform: uppercase;
 }
 
+.industry-project-logo {
+	width: 128px;
+	height: 58px;
+	object-fit: contain;
+}
+
+.industry-project-logo.skt {
+	object-fit: cover;
+	object-position: center;
+}
+
+.industry-project-partner {
+	display: block;
+	margin-top: 10px;
+	color: #2456a6;
+	font-size: 12px;
+	font-weight: 800;
+	letter-spacing: .05em;
+	text-transform: uppercase;
+}
+
+.industry-project-title {
+	min-height: 72px;
+	margin: 8px 0 12px;
+	font-weight: 700;
+	line-height: 1.4;
+}
+
+.industry-project-meta {
+	display: grid;
+	gap: 5px;
+	color: #66758f;
+	font-size: 12px;
+	line-height: 1.4;
+}
+
+.industry-project-meta span {
+	display: block;
+}
+
+.funded-project-period {
+	display: block;
+	margin-top: 6px;
+	color: #66758f;
+	font-size: 12px;
+	text-align: center;
+}
+
         </style>
 
 <style>
@@ -1765,7 +1813,7 @@ html {
                                                 
                                             </ul>
                                         </p>
-                                        
+
                                     </div>
 
                                     <a href="conferences.html" class="custom-btn btn">Publications</a>
@@ -1990,65 +2038,177 @@ html {
                                     <!--<h6><a href="#" class="news-block-title-link">Research Partners</a> </h6>-->
                         </div>
 
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <a href="#" class="d-block">
+                                    <img src="images/logos/youth_identity_ai.svg" class="featured-block-image img-fluid" alt="AI-mediated youth identity research project graphic">
+                                    <p class="featured-block-text">Adaptive Conversational Agents for Youth Identity Conflict</p>
+                                </a>
+                                <span class="funded-project-period">Sep 2026–Aug 2029</span>
+                            </div>
+                        </div>
 
                         <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
-                            <div class="featured-block d-flex justify-content-center align-items-center">
-                                <a href="project1.html" class="d-block">
-                                    <img src="images/logos/project1.png" class="featured-block-image img-fluid" alt="">
-
-                                    <p class="featured-block-text">New Generation Databases and Data Empowering Technologies </p>
-                                </a>
-                            </div>
-                        </div>
-
-
-                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0 mb-md-4">
-                            <div class="featured-block d-flex justify-content-center align-items-center">
-                                <a href="project2.html" class="d-block">
-                                    <img src="images/logos/project2.png" class="featured-block-image img-fluid" alt="">
-
-                                    <p class="featured-block-text">System Infrastructure for Next-generation Data Lakehouse and Tensor Database System Research</p>
-                                </a>
-                            </div>
-                        </div>
-
-
-                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0 mb-md-4">
-                            <div class="featured-block d-flex justify-content-center align-items-center">
-                                <a href="project3.html" class="d-block">
-                                    <img src="images/logos/project3.png" class="featured-block-image img-fluid" alt="">
-
-                                    <p class="featured-block-text">DeepMMPlanner: Deep Multimodal Large Language Model Training Planner</p>
-                                </a>
-                            </div>
-                        </div>
-
-                        
-                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
-                            <div class="featured-block d-flex justify-content-center align-items-center">
-                                <a href="project4.html" class="d-block">
-                                    <img src="images/logos/project4.png" class="featured-block-image img-fluid" alt="">
-
-                                    <p class="featured-block-text">HPC Library for Exascale Linear Solver</p>
-                                </a>
-                            </div>
-                        </div>
-
-
-                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
-                            <div class="featured-block d-flex justify-content-center align-items-center">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
                                 <a href="#" class="d-block">
                                     <img src="images/logos/project5.png" class="featured-block-image img-fluid" alt="">
-
                                     <p class="featured-block-text">Development of Industry-Specific Physical AI Foundation Models</p>
                                 </a>
+                                <span class="funded-project-period">Jun 2026–Dec 2029</span>
                             </div>
                         </div>
 
-                        
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <a href="project4.html" class="d-block">
+                                    <img src="images/logos/project4.png" class="featured-block-image img-fluid" alt="">
+                                    <p class="featured-block-text">HPC Library for Exascale Linear Solver</p>
+                                </a>
+                                <span class="funded-project-period">Sep 2025–Aug 2027</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <a href="project3.html" class="d-block">
+                                    <img src="images/logos/project3.png" class="featured-block-image img-fluid" alt="">
+                                    <p class="featured-block-text">DeepMMPlanner: Deep Multimodal Large Language Model Training Planner</p>
+                                </a>
+                                <span class="funded-project-period">Sep 2025–Aug 2026</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <a href="project1.html" class="d-block">
+                                    <img src="images/logos/project1.png" class="featured-block-image img-fluid" alt="">
+                                    <p class="featured-block-text">New Generation Databases and Data Empowering Technologies</p>
+                                </a>
+                                <span class="funded-project-period">Aug 2024–Jul 2029</span>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <a href="project2.html" class="d-block">
+                                    <img src="images/logos/project2.png" class="featured-block-image img-fluid" alt="">
+                                    <p class="featured-block-text">System Infrastructure for Next-generation Data Lakehouse and Tensor Database System Research</p>
+                                </a>
+                                <span class="funded-project-period">May 2024–Apr 2025</span>
+                            </div>
+                        </div>
+
                     </div>
                 </div>
             </section>
+
+            <!-- Industry Funded Projects 
+            <section class="section-padding">
+                <div class="container">
+                    <div class="row">
+                        <div class="news-block-title mb-2">
+                            <h6 class="mb-3"><a href="#" class="news-block-title-link"></a>Projects Funded by Industry Partners</h6>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <img src="images/logos/SKT.png" class="featured-block-image industry-project-logo skt" alt="SK Telecom logo">
+                                <div class="industry-project-partner">SK Telecom</div>
+                                <p class="featured-block-text industry-project-title">AI-RAN Reference Model NPU Enhancement</p>
+                                <div class="industry-project-meta">
+                                    <span><i class="bi bi-calendar3" aria-hidden="true"></i> Jun–Dec 2026</span>
+                                    <span><i class="bi bi-person-badge" aria-hidden="true"></i> Principal Investigator</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <img src="images/logos/SAP_2011_logo.svg.png" class="featured-block-image industry-project-logo" alt="SAP logo">
+                                <div class="industry-project-partner">SAP</div>
+                                <p class="featured-block-text industry-project-title">Vector-Augmented Relational Query Optimizer</p>
+                                <div class="industry-project-meta">
+                                    <span><i class="bi bi-calendar3" aria-hidden="true"></i> Oct 2025–Oct 2026</span>
+                                    <span><i class="bi bi-person-badge" aria-hidden="true"></i> Principal Investigator</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <img src="images/logos/SKT.png" class="featured-block-image industry-project-logo skt" alt="SK Telecom logo">
+                                <div class="industry-project-partner">SK Telecom</div>
+                                <p class="featured-block-text industry-project-title">AI-RAN Reference Model and Orchestrator Development</p>
+                                <div class="industry-project-meta">
+                                    <span><i class="bi bi-calendar3" aria-hidden="true"></i> Jun–Dec 2025</span>
+                                    <span><i class="bi bi-person-badge" aria-hidden="true"></i> Principal Investigator</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <img src="images/logos/SAP_2011_logo.svg.png" class="featured-block-image industry-project-logo" alt="SAP logo">
+                                <div class="industry-project-partner">SAP</div>
+                                <p class="featured-block-text industry-project-title">Learned Query Optimizer with Proximal Policy Optimization</p>
+                                <div class="industry-project-meta">
+                                    <span><i class="bi bi-calendar3" aria-hidden="true"></i> Jun–Dec 2025</span>
+                                    <span><i class="bi bi-person-badge" aria-hidden="true"></i> Principal Investigator</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <img src="images/logos/hynix.png" class="featured-block-image industry-project-logo" alt="SK hynix logo">
+                                <div class="industry-project-partner">SK Hynix</div>
+                                <p class="featured-block-text industry-project-title">CMM-Hybrid-Aware Storage Manager for HTAP Workload Acceleration</p>
+                                <div class="industry-project-meta">
+                                    <span><i class="bi bi-calendar3" aria-hidden="true"></i> Oct 2024–Sep 2025</span>
+                                    <span><i class="bi bi-person-badge" aria-hidden="true"></i> Principal Investigator</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <img src="images/logos/SKT.png" class="featured-block-image industry-project-logo skt" alt="SK Telecom logo">
+                                <div class="industry-project-partner">SK Telecom</div>
+                                <p class="featured-block-text industry-project-title">AI-RAN Advanced Technology Development</p>
+                                <div class="industry-project-meta">
+                                    <span><i class="bi bi-calendar3" aria-hidden="true"></i> Aug 2024–Jul 2025</span>
+                                    <span><i class="bi bi-person-badge" aria-hidden="true"></i> Principal Investigator</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <img src="images/logos/Samsung.png" class="featured-block-image industry-project-logo" alt="Samsung Electronics logo">
+                                <div class="industry-project-partner">Samsung Electronics</div>
+                                <p class="featured-block-text industry-project-title">CMM-Hybrid-Aware Storage Manager for HTAP Workload Acceleration</p>
+                                <div class="industry-project-meta">
+                                    <span><i class="bi bi-calendar3" aria-hidden="true"></i> Aug 2024–Jul 2025</span>
+                                    <span><i class="bi bi-person-badge" aria-hidden="true"></i> Principal Investigator</span>
+                                </div>
+                            </div>
+                        </div>
+
+                        <div class="col-lg-3 col-md-6 col-12 mb-4 mb-lg-0">
+                            <div class="featured-block d-flex flex-column justify-content-center align-items-center">
+                                <img src="images/logos/hynix.png" class="featured-block-image industry-project-logo" alt="SK hynix logo">
+                                <div class="industry-project-partner">SK Hynix</div>
+                                <p class="featured-block-text industry-project-title">CMS ANN Algorithm for Vector Database Acceleration</p>
+                                <div class="industry-project-meta">
+                                    <span><i class="bi bi-calendar3" aria-hidden="true"></i> Jul 2024–Jun 2025</span>
+                                    <span><i class="bi bi-person-badge" aria-hidden="true"></i> Principal Investigator</span>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            -->
 
 
 
